@@ -1,11 +1,11 @@
 {
-  "version": "0.0.87",
-  "notes": "HanhCute v0.0.87",
-  "pub_date": "2026-09-22T10:14:34Z",
+  "version": "0.0.88",
+  "notes": "HanhCute v0.0.88 - Added Cohere Transcribe 2 Nano (transcribe-cpp 0.6.0)",
+  "pub_date": "2026-12-08T04:09:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWJpWU5sZytGMDZyUHlWRkNFMjZSMlpWYUhVLzB6eCtNUXA3V2F1RHNwSzlHeVNCeXRrZFUwbHdqNkNBWXRKN2M1VnB3R2RmSXBUWStrZFFKMU1PM1hnbEt1THdpUFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwMDcyMDM1CWZpbGU6SGFuaEN1dGUuYXBwLnRhci5negppdGZBbExORUZSYnVzOGlLb0h0RENpTlZxZ1ZsOVA3Z0o2MG1PRUJGOVIxc1FyVS9PTmpYMWI1RWlHd0ZYZ2RvN2I3ajBWdGlFZC9QbnFUSTlHTjVEUT09Cg==",
-      "url": "https://github.com/ductm104/Handy/releases/download/v0.0.87/HanhCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWJpWU5sZytGMDlLd0xyclBJY0g2dDV6WDFsRnIvdEdtZXp0VWsyNE14aUQ3Tm02aWRlMHFOZFdCYnBtSGtHaFdENjJMU0FJSnExVFYyam1EeUNJMnEwS0YwYU0weWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAyOTczCWZpbGU6SGFuaEN1dGUuYXBwLnRhci5negp2dm9qMVBrbC9tZ1VyTFR2RVhGOURrc2tXUWFjRW9BR0k1c1YwUlNDd25FbkpRZVFHdzJBVGlkTFFYSTh1OVdMWGRHay8yOVhrK3NKNDU2b0VFdklEUT09Cg==",
+      "url": "https://github.com/ductm104/Handy/releases/download/v0.0.88/HanhCute.app.tar.gz"
     }
   }
 }
