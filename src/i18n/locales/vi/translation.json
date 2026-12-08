@@ -93,6 +93,10 @@
         "name": "Cohere",
         "description": "Mô hình lớn, chậm hơn, nhưng rất chính xác và đa ngôn ngữ."
       },
+      "cohere-transcribe-2.0-nano": {
+        "name": "Cohere Transcribe 2 Nano",
+        "description": "Nhanh, chính xác với 14 ngôn ngữ trên mọi phần cứng."
+      },
       "phowhisper-small": {
         "name": "PhoWhisper Small",
         "description": "Vietnamese Whisper fine-tune. Fast and fairly accurate."

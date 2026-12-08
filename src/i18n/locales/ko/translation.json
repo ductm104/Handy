@@ -93,6 +93,10 @@
         "name": "Cohere",
         "description": "크고 느리지만 매우 정확한 다국어 모델."
       },
+      "cohere-transcribe-2.0-nano": {
+        "name": "Cohere Transcribe 2 Nano",
+        "description": "Fast, accurate dictation in 14 languages on any hardware."
+      },
       "phowhisper-small": {
         "name": "PhoWhisper Small",
         "description": "Vietnamese Whisper fine-tune. Fast and fairly accurate."

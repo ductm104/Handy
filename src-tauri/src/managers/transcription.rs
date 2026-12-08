@@ -234,8 +234,15 @@ impl TranscribeCppEngine {
         ensure_transcribe_backends();
 
         let (backend, device) = resolve_transcribe_backend(accelerator, gpu_device);
-        let model = Model::load_with(model_path, &ModelOptions { backend, device })
-            .map_err(|e| anyhow::anyhow!("Failed to initialize Whisper context: {}", e))?;
+        let model = Model::load_with(
+            model_path,
+            &ModelOptions {
+                backend,
+                device,
+                ..Default::default()
+            },
+        )
+        .map_err(|e| anyhow::anyhow!("Failed to initialize Whisper context: {}", e))?;
         let bound_backend = model.backend();
         let bound_device = model
             .device()
@@ -1071,10 +1078,16 @@ impl TranscriptionManager {
                                 Some(settings.custom_words.join(", "))
                             };
 
+                            let supports_translation = self
+                                .model_manager
+                                .get_model_info(&settings.selected_model)
+                                .map(|info| info.supports_translation)
+                                .unwrap_or(false);
+
                             match whisper_engine.transcribe(
                                 audio,
                                 whisper_language,
-                                settings.translate_to_english,
+                                settings.translate_to_english && supports_translation,
                                 initial_prompt,
                                 no_context,
                                 progress_callback.clone(),

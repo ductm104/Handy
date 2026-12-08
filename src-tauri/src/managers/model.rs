@@ -696,6 +696,37 @@ impl ModelManager {
                 speed_score: 0.60,
                 supports_translation: false,
                 is_recommended: false,
+                supported_languages: cohere_languages.clone(),
+                supports_language_selection: true,
+                is_custom: false,
+            },
+        );
+
+        available_models.insert(
+            "cohere-transcribe-2.0-nano".to_string(),
+            ModelInfo {
+                id: "cohere-transcribe-2.0-nano".to_string(),
+                name: "Cohere Transcribe 2 Nano".to_string(),
+                description: "Fast, accurate dictation in 14 languages on any hardware."
+                    .to_string(),
+                filename: "cohere-transcribe-2.0-nano-Q8_0.gguf".to_string(),
+                url: Some(
+                    "https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf/resolve/e964315c3683c5c767418452ccce0819f455ac11/cohere-transcribe-2.0-nano-Q8_0.gguf"
+                        .to_string(),
+                ),
+                sha256: Some(
+                    "2afb16bce03e75f2c25aefc3dbc0eaba8734a98a6ddb3bba50147d6b6fcbcd89".to_string(),
+                ),
+                size_mb: 503,
+                is_downloaded: false,
+                is_downloading: false,
+                partial_size: 0,
+                is_directory: false,
+                engine_type: EngineType::Whisper,
+                accuracy_score: 0.85,
+                speed_score: 0.85,
+                supports_translation: false,
+                is_recommended: false,
                 supported_languages: cohere_languages,
                 supports_language_selection: true,
                 is_custom: false,
